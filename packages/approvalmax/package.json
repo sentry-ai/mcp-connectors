@@ -1,0 +1,46 @@
+{
+  "name": "@sentry-ai/mcp-approvalmax",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ApprovalMax MCP server: read-only approval requests from ApprovalMax for Claude and other MCP clients",
+  "license": "MIT",
+  "author": "Sentry AI Solutions Limited (https://sentrysolutions.ai)",
+  "homepage": "https://sentrysolutions.ai",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "mcp-approvalmax": "./dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "approvalmax",
+    "approvals",
+    "accounts-payable",
+    "claude"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/bin.js"
+  },
+  "dependencies": {
+    "@sentry-ai/mcp-shared": "0.1.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.2"
+  }
+}

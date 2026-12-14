@@ -1,0 +1,25 @@
+{
+  "name": "mcp-connectors",
+  "private": true,
+  "description": "MCP connectors for business software, by Sentry AI",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/shared",
+    "packages/approvalmax",
+    "packages/mbie-market-rent"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

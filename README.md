@@ -4,6 +4,8 @@ Open-source [Model Context Protocol](https://modelcontextprotocol.io) (MCP) serv
 
 ## Connectors
 
+Guides: [Claude connectors and MCP servers explained](https://sentrysolutions.ai/claude-connectors), [connect Claude to ApprovalMax](https://sentrysolutions.ai/claude-connectors/approvalmax), [NZ market rent data in Claude](https://sentrysolutions.ai/claude-connectors/nz-market-rent) and [connect Claude to Xero](https://sentrysolutions.ai/claude-connectors/xero).
+
 | System | What it is | Tools | Repository |
 |---|---|---|---|
 | ApprovalMax | Approval workflows for bills and purchase orders, connected to Xero | 7 read-only tools for approval requests, what is waiting, what was approved but did not sync, and approver turnaround. Xero-connected organisations only | [sentry-ai/approvalmax-mcp-server](https://github.com/sentry-ai/approvalmax-mcp-server) |
